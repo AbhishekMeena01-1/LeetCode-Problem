@@ -6,9 +6,9 @@ class Solution {
                 int t=nums[i];
                 nums[i]=nums[j];
                 nums[j]=t;
-                j++;
-            }
             
+            j++;
         }
     }
-    }
+}
+}
